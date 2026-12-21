@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ひかり隣保管保育園むけ資料</title>
+<meta name="claude:search" content="療育事業の提案資料（全43枚）をスライド画像で閲覧するページ。伴走支援コンサル（プランA）とFC加盟（プランB）の2つのプランの比較、コンサルの費用と申請書類の雛形、柏市での2027年4月開所に向けた逆算スケジュールと役割分担のスライドへすぐ飛べるボタン付き。スマートフォンでも縦スクロールで読めます。">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fdf7f0,#1c2129);--ink:light-dark(#34465a,#e8edf2);--card:light-dark(#fff,#262c36);--acc:#c4553f;--mute:light-dark(#6b7783,#a3adb8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hiragino Sans","Meiryo UI","Noto Sans JP",sans-serif;overflow-x:clip}
+header{max-width:1100px;margin:0 auto;padding:28px 16px 8px}
+h1{font-size:clamp(24px,5vw,38px);line-height:1.15;margin:0 0 6px}
+header p{margin:0 0 14px;color:var(--mute)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+nav a.fc{background:#3a8462}
+nav a.sub{background:var(--card);color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 20%,transparent)}
+nav a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+main{max-width:1100px;margin:0 auto;padding:8px 16px 48px;display:grid;gap:18px}
+figure{margin:0;background:var(--card);border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgb(0 0 0/.08);scroll-margin-top:12px}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+figcaption{padding:8px 14px;font-size:13px;color:var(--mute)}
+figure.key{outline:3px solid var(--acc)}
+</style>
+</head>
+<body>
+<header>
+<h1>ひかり隣保管保育園さま むけ資料</h1>
+<p>療育事業「GLOBAL VISION PROJECT」ご提案書（全43枚）。伴走支援コンサル（プランA）とFC加盟（プランB）の2つのプランでご提案します。プランの比較は26枚目、柏市での4月開所スケジュールは40〜42枚目です。</p>
+<nav>
+<a href="#s26">26 プラン比較</a>
+<a href="#s28">28 コンサル費用</a>
+<a href="#s29">29 書類の雛形</a>
+<a class="fc" href="#s31">31 FC加盟の詳細</a>
+<a href="#s40">40 逆算スケジュール</a>
+<a href="#s42">42 役割分担と初動</a>
+<a class="sub" href="#s01">表紙へ</a>
+</nav>
+</header>
+<main id="deck"></main>
+<script>
+{
+  const total=43,key=[26,28,29,40,41,42];
+  const html=Array.from({length:total},(_, i)=>{
+    const n=String(i+1).padStart(2,'0');
+    return `<figure id="s${n}"${key.includes(i+1)?' class="key"':''}><img src="slides/d${n}.png" alt="スライド ${i+1}" loading="${i<2?'eager':'lazy'}"><figcaption>${i+1} / ${total}</figcaption></figure>`;
+  }).join('');
+  document.getElementById('deck').innerHTML=html;
+  const go=()=>{const h=location.hash.slice(1);const el=h&&document.getElementById(h);if(el)el.scrollIntoView()};
+  addEventListener('hashchange',go);go();
+}
+</script>
+</body>
+</html>
