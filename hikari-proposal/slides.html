@@ -47,7 +47,7 @@ td:first-child{font-weight:700}
 <!-- 1 cover -->
 <section class="s" id="n01">
   <div style="position:absolute;left:72px;top:142px;font:700 22px/1 'Noto Sans JP';letter-spacing:.2em;color:#c4553f">CONSULTING &amp; FRANCHISE PROPOSAL</div>
-  <div style="position:absolute;left:72px;top:205px;font:300 58px/1.68 'Noto Sans JP'">ひかり隣保管保育園さまへ<br>次世代型 療育事業<br>「GLOBAL VISION PROJECT」</div>
+  <div style="position:absolute;left:72px;top:205px;font:300 58px/1.68 'Noto Sans JP'">ひかり隣保館保育園さまへ<br>次世代型 療育事業<br>「GLOBAL VISION PROJECT」</div>
   <div style="position:absolute;left:72px;top:520px;width:930px;font:400 23px/1.65 'Noto Sans JP';color:#5b6876">児童発達支援＋放課後等デイサービスの多機能型で、0歳から18歳まで子どもを支える園へ。<b style="color:#c4553f;font-weight:700">伴走支援コンサルティング</b>と<b style="color:#3a8462;font-weight:700">FC加盟</b>の2つのプランでご提案します。</div>
   <div style="position:absolute;left:72px;top:777px;font:700 21px/1 'Noto Sans JP'">株式会社リノヴェ（GLOBAL VISION PROJECT 本部）</div>
   <div style="position:absolute;left:1103px;top:71px;width:398px;height:398px;border-radius:50%;background:#fbe8e2"></div>
@@ -230,7 +230,7 @@ td:first-child{font-weight:700}
   <h2>年明けすぐに着手すれば、4月開所に間に合います</h2>
   <div class="body" style="top:196px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px">
     <div class="card" style="height:520px">
-      <div class="lab r">貴園（ひかり隣保管保育園さま）</div>
+      <div class="lab r">貴園（ひかり隣保館保育園さま）</div>
       <div class="h">ご判断・準備と書類の作成</div>
       <ul><li>物件・設備の確定、内装の手配</li><li>応募対応、面接、採用決定・雇用契約</li><li>登記事項証明書・定款など法人書類</li><li>職員の資格証・経歴の収集</li><li>雛形をもとに申請書類を書き換え</li><li>柏市との協議、押印・提出</li></ul>
     </div>
@@ -271,7 +271,7 @@ td:first-child{font-weight:700}
 <div id="olds"></div>
 <script>
 const olds={s20:[18,"#ffffff"],s21:[19,"#fff8f1"],s22:[20,"#fff8f1"],s23:[21,"#ffffff"],s24:[22,"#fff8f1"],s25:[23,"#ffffff"],s26:[24,"#fff8f1"],s29:[25,"#ffffff"],s18:[32,"#ffffff"],s19:[33,"#fff8f1"],s27:[34,"#ffffff"],s28:[35,"#fff8f1"],s30:[36,"#fff8f1"],s31:[37,"#ffffff"],s32:[38,"#fff8f1"],s36:[39,"#ffffff"],s33:[40,"#fff8f1"]};
-document.getElementById('olds').innerHTML=Object.entries(olds).map(([k,[n,c]])=>`<section class="old" id="o_${k}"><img src="orig/${k}.png"><div class="patch" style="background:${c}"></div><div class="pg">${n}</div></section>`).join('');
+document.getElementById('olds').innerHTML=Object.entries(olds).map(([k,[n,c]])=>`<section class="old" id="o_${k}"><img src="orig/${k}.png"><div class="patch" style="background:${c}"></div><div class="pg">${n}</div>${k==='s33'?'<div style="position:absolute;left:90px;top:36px;width:530px;height:46px;background:#fff8f1"></div><div class="eb" style="top:48px">SCHEDULE｜ひかり隣保館保育園さま（柏市）</div>':''}</section>`).join('');
 </script>
 </body>
 </html>
